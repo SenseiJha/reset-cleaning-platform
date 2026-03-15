@@ -106,7 +106,7 @@ export default function CustomerView({ onBack }: Props) {
     const newBooking: Booking = {
       id: `b${Date.now()}`,
       customerId: "c1",
-      customerName: "Ananya Rao",
+      customerName: "Sidhant Jha",
       providerId: selectedProvider.id,
       providerName: selectedProvider.name,
       serviceType: selectedService,
@@ -618,7 +618,8 @@ export default function CustomerView({ onBack }: Props) {
           <span className="font-display font-bold text-xl">RESET</span>
         </div>
         <div className="flex items-center gap-3">
-          <span className="text-sm text-muted-foreground">Ananya Rao</span>
+          <span className="text-sm text-muted-foreground">Sidhant Jha
+          </span>
           <Button variant="ghost" size="sm" onClick={onBack}>
             Exit
           </Button>
@@ -629,7 +630,7 @@ export default function CustomerView({ onBack }: Props) {
         {/* Book Now CTA */}
         <div className="rounded-2xl bg-gradient-to-r from-primary to-primary/70 p-8 text-primary-foreground">
           <h2 className="font-display text-2xl font-bold mb-2">
-            Good morning, Ananya!
+            Good morning, Sidhant!
           </h2>
           <p className="text-primary-foreground/80 mb-6">
             Your home deserves a refresh today.
